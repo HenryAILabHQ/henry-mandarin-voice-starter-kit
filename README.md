@@ -2,6 +2,8 @@
 
 Build your first Mandarin voiceover or customer support demo with ElevenLabs. Preview text locally with Python or Node.js. No packages to install.
 
+**Prefer a visual workflow?** [Import the n8n article and RSS workflow](https://github.com/HenryAILabHQ/n8n-mandarin-article-to-audio) to preview a Chinese lesson or newsletter without an API key. Recording an MP3 uses ElevenLabs credits.
+
 **[Hear Henry in the Voice Library](https://elevenlabs.io/voices/G7hYRdg2L7YRMnIuBwxY)** · [Import Mandarin Customer Support](https://elevenlabs.io/app/agents/templates/tmpl_9801masg894qf02s5cwc346yf89b) · [Import Mandarin Appliance Advisor](https://elevenlabs.io/app/agents/templates/tmpl_6801mas0xa1neyqawfqbdy8e2c32)
 
 ## Try it offline
